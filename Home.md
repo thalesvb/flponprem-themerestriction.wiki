@@ -8,3 +8,4 @@
 
 A simple example implementation is provided for reference, but shouldn't be really used as a copy/inheritance for the real deal. It restricts by user and allows only a few themes for that specific user.
 
+![Launchpad settings displaying only a few themes after restriction](https://github.com/thalesvb/flponprem-themerestriction/wiki/img/themesel.png)
